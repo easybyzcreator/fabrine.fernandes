@@ -265,8 +265,9 @@ export default function App() {
                 className="inline-block hover:opacity-90 transition-opacity active:scale-95 duration-200"
               >
                 <img
-                  src="https://i.ibb.co/39WMgr3L/l-ebc.png"
+                  src="https://raw.githubusercontent.com/easybyzcreator/imagens/f54ac4350fabc37dae34d0c272c716cc22d75ea9/logo%20easy%20byz%20-%20fundo%20transparente.png"
                   alt="EBC Logo"
+                  referrerPolicy="no-referrer"
                   className="h-[96px] w-auto object-contain"
                 />
               </a>
